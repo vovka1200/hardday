@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Hard day</string>
+    <string name="log_in_button">Войти</string>
+    <string name="authorize">Авторизация</string>
+    <string name="username">Пользователь</string>
+    <string name="password">Пароль</string>
+</resources>
