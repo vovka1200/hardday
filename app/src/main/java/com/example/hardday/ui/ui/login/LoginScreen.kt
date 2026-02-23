@@ -26,7 +26,7 @@ import com.example.hardday.ui.theme.HardDayTheme
 @Preview
 @Composable
 fun LoginScreen(
-    onNavigateToLogin: () -> Unit
+    onNavigateToLogin: () -> Unit = {}
 ) {
     HardDayTheme {
         Surface(
